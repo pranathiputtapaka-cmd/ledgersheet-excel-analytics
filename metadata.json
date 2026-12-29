@@ -1,0 +1,6 @@
+{
+  "name": "LedgerSheet — Excel Data Analysis & Reporting",
+  "description": "Interactive Excel data analysis and reporting studio featuring data cleaning, structured tables, live Excel formulas (IF/IFS, SUMIFS/COUNTIFS, text and date functions), conditional formatting, PivotTables, PivotCharts, business insights, and real multi-sheet .xlsx workbook export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
